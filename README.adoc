@@ -1,7 +1,8 @@
 ifndef::env-github[]
 = Themed SVG
 endif::[]
-:toc:
+:toc: macro
+:toc-title:
 :toclevels: 2
 
 ifdef::env-github[]
@@ -26,6 +27,15 @@ ifdef::env-github[]
 </div>
 ++++
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 Themed SVG gives diagram producers and site builders a shared contract for
 semantic SVG colors. A versioned manifest says what a color _means_ and exactly

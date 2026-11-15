@@ -2,6 +2,13 @@
 
 This timeline records user-visible changes to `@dev-centr/themed-svg`.
 
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+* Detail: link:changelog-details/2026-11-15%20-%20readme-contents-list.adoc[README contents list].
+
 == 0.2.3 — 2026-09-10
 
 * Preserved sibling Mermaid classDef stylesheet selectors that share the
