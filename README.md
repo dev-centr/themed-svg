@@ -1,14 +1,14 @@
-# @dev-centr/themed-svg
+# @devcentr/themed-svg
 
 A semantic light/dark theming standard and structural transformer for web SVG
 diagrams.
 
 ```bash
-pnpm add @dev-centr/themed-svg
+pnpm add @devcentr/themed-svg
 ```
 
 ```ts
-import { transformSvg } from '@dev-centr/themed-svg';
+import { transformSvg } from '@devcentr/themed-svg';
 
 const result = transformSvg(svg, manifest, {
   // host is the default
@@ -35,7 +35,7 @@ The recommended web path is default `host` output loaded by the sanitizing
 
 ```html
 <script type="module">
-  import '@dev-centr/themed-svg/register';
+  import '@devcentr/themed-svg/register';
 </script>
 <themed-svg src="/diagram.host.svg" alt="System architecture"></themed-svg>
 ```
@@ -46,7 +46,7 @@ as a normal image and progressively upgrade it on owned sites:
 ```html
 <img data-themed-svg src="/diagram.svg" alt="System architecture">
 <script type="module">
-  import { upgradeThemedSvgImages } from '@dev-centr/themed-svg/register';
+  import { upgradeThemedSvgImages } from '@devcentr/themed-svg/register';
   upgradeThemedSvgImages();
 </script>
 ```
@@ -67,10 +67,10 @@ outputs, or its stricter runtime contract are also needed.
 
 The self-contained registration bundle is available at
 `browser/themed-svg-element.js` and from the version-pinned npm CDN URL
-`https://cdn.jsdelivr.net/npm/@dev-centr/themed-svg@0.2.0/browser/themed-svg-element.js`;
+`https://cdn.jsdelivr.net/npm/@devcentr/themed-svg@0.2.0/browser/themed-svg-element.js`;
 unreleased commits can use
 `https://cdn.jsdelivr.net/gh/dev-centr/themed-svg@COMMIT/browser/themed-svg-element.js`.
-The explicit APIs are exported from `@dev-centr/themed-svg/runtime`.
+The explicit APIs are exported from `@devcentr/themed-svg/runtime`.
 
 The committed diagram convention is `diagram.mmd`, `diagram.theme.json`,
 `diagram.svg` (`standalone-adaptive`), and `diagram.host.svg` (`host`). Render
@@ -91,8 +91,8 @@ Native editors can run `themed-svg-stdio` for the version 1 streaming JSONL
 protocol, or `themed-svg --stdio json` for one request. Operations inspect,
 validate, transform, fail-closed sanitize, and deterministically export
 adaptive, host, fixed, light, and dark artifacts. TypeScript protocol APIs are
-available from `@dev-centr/themed-svg/protocol`; its JSON Schema is exported
-from `@dev-centr/themed-svg/schema/stdio-v1`.
+available from `@devcentr/themed-svg/protocol`; its JSON Schema is exported
+from `@devcentr/themed-svg/schema/stdio-v1`.
 
 Mermaid is one possible downstream consumer. The standard and package are
 diagram-generator neutral.

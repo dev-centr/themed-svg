@@ -34,7 +34,7 @@ See [`fixtures/before.svg`](fixtures/before.svg) and
 Until upstream lands:
 
 ```bash
-pnpm add @dev-centr/mermaid-svg-css-vars
+pnpm add @devcentr/mermaid-svg-css-vars
 mermaid-svg-css-vars --manifest diagram.theme.json --dual-output diagram.raw.svg
 ```
 

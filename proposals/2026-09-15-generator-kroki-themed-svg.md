@@ -10,10 +10,10 @@
 - Acceleration package (emit/hook contracts + fixtures): [`proposals/acceleration/`](acceleration/)
 
 **Audience:** Mermaid and Kroki maintainers / implementers  
-**Reference contract:** [`@dev-centr/themed-svg`](https://github.com/dev-centr/themed-svg) (MIT)  
+**Reference contract:** [`@devcentr/themed-svg`](https://github.com/dev-centr/themed-svg) (MIT)  
 **Adapters (polyfills until upstream lands):**
 
-- [`@dev-centr/mermaid-svg-css-vars`](https://github.com/dev-centr/mermaid-svg-css-vars)
+- [`@devcentr/mermaid-svg-css-vars`](https://github.com/dev-centr/mermaid-svg-css-vars)
 - [`@dev-centr/plantuml-svg-css-vars`](https://github.com/dev-centr/plantuml-svg-css-vars)
 
 This document proposes solving light/dark diagram theming at the **generator and Kroki** layer so every consumer (docs sites, static hosts, Antora, MkDocs, GitHub Pages, IDE previews) inherits a correct default. It deliberately does **not** ask AsciiDoc, Antora, or `asciidoctor-kroki` to own the contract.
@@ -46,7 +46,7 @@ A permanent fix belongs where colors are first decided: **the diagram generator*
 
 ## Proposed contract (Themed SVG v1 summary)
 
-[`@dev-centr/themed-svg`](https://github.com/dev-centr/themed-svg) defines a generator-neutral contract. Mermaid/Kroki need not depend on that package; they should emit compatible *behavior*. The essentials:
+[`@devcentr/themed-svg`](https://github.com/dev-centr/themed-svg) defines a generator-neutral contract. Mermaid/Kroki need not depend on that package; they should emit compatible *behavior*. The essentials:
 
 ### Semantic tokens (roles, not hex)
 
@@ -170,7 +170,7 @@ PlantUML’s skinparams are powerful but still tend to produce fixed paints. A K
 
 - Forking or specializing **`asciidoctor-kroki`** as the long-term home of the contract.
 - Putting themed diagram semantics into **Antora core** or the **AsciiDoc language**.
-- Requiring every consumer to adopt the `@dev-centr/themed-svg` npm package (compatible emission is enough).
+- Requiring every consumer to adopt the `@devcentr/themed-svg` npm package (compatible emission is enough).
 - Solving print/PDF color management in this RFC (fixed export remains valid).
 
 Docs tools should stay thin clients of generator/Kroki output.

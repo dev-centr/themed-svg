@@ -28,9 +28,9 @@ describe('runtime SSR and packaging', () => {
       'return import(specifier)'
     ) as (specifier: string) => Promise<Record<string, unknown>>;
     const [packageRoot, packageRuntime, packageProtocol] = await Promise.all([
-      importPackage('@dev-centr/themed-svg'),
-      importPackage('@dev-centr/themed-svg/runtime'),
-      importPackage('@dev-centr/themed-svg/protocol'),
+      importPackage('@devcentr/themed-svg'),
+      importPackage('@devcentr/themed-svg/runtime'),
+      importPackage('@devcentr/themed-svg/protocol'),
     ]);
     assert.equal(packageRoot.mountThemedSvg, packageRuntime.mountThemedSvg);
     assert.equal(

@@ -1,6 +1,12 @@
 = Changelog
 
-This timeline records user-visible changes to `@dev-centr/themed-svg`.
+This timeline records user-visible changes to `@devcentr/themed-svg`.
+
+== 2026-12-04
+
+=== npm scope
+
+* The published package name is `@devcentr/themed-svg`.
 
 == 2026-11-15
 

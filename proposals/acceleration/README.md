@@ -25,7 +25,7 @@ PR [#8008](https://github.com/mermaid-js/mermaid/pull/8008) adds opt-in:
 
 See [`mermaid/EMIT-CONTRACT.md`](mermaid/EMIT-CONTRACT.md) and before/after fixtures under [`mermaid/fixtures/`](mermaid/fixtures/).
 
-Community polyfill until merged: [`@dev-centr/mermaid-svg-css-vars`](https://github.com/dev-centr/mermaid-svg-css-vars).
+Community polyfill until merged: [`@devcentr/mermaid-svg-css-vars`](https://github.com/dev-centr/mermaid-svg-css-vars).
 
 ### Kroki (shared delivery switch)
 
