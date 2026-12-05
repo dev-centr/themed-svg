@@ -1,6 +1,6 @@
 {
   "name": "@devcentr/themed-svg",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "A semantic light/dark theming standard and structural transformer for web SVG diagrams.",
   "type": "module",
   "license": "MIT",

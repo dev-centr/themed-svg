@@ -7,6 +7,7 @@ This timeline records user-visible changes to `@devcentr/themed-svg`.
 === npm scope
 
 * The published package name is `@devcentr/themed-svg`.
+* 0.2.4 is the first release published by the GitHub Actions trusted publisher.
 
 == 2026-11-15
 
