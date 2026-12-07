@@ -237,6 +237,26 @@ not use the `.host.svg` sibling convention.
 `upgradeThemedSvgImage()` upgrades one image. `upgradeThemedSvgImages()` scans
 `img[data-themed-svg]` by default and safely ignores images already upgraded.
 
+== Icons and motion
+
+Themed SVG is the house vector contract for **icons** as well as diagrams.
+Keep one source SVG plus a sidecar manifest (`*.theme.json`) with:
+
+* Semantic tokens (`color.icon.fg`, …) and **named presets** (`light`, `dark`,
+  plus any extended presets such as `high-contrast`)
+* Explicit bindings from tokens to presentation attributes or CSS declarations
+* Concrete default colors inside each preset so `host` output can emit
+  `var(--themed-svg-<namespace>-…, <fallback>)` — hosts flip light/dark (or
+  another preset) without hand-editing fills
+
+**Animation:** author motion with CSS `@keyframes` / `animation` inside a
+`<style>` element in the source SVG. The transformer and web runtime **reject
+SMIL** (`animate`, `set`, …) as part of the sanitizer security model. Prefer
+animating opacity/transform so theme-bound fills can stay static across presets.
+Native hosts that do not run CSS (for example DUI/Dew) should bake `fixed` or
+`paired-fixed` outputs per preset and keep motion for web/docs surfaces, or
+re-transform when the host theme changes.
+
 == Output modes
 
 `host` (default)::

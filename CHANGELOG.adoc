@@ -2,6 +2,14 @@
 
 This timeline records user-visible changes to `@devcentr/themed-svg`.
 
+== 2026-12-06
+
+=== Icons and CSS motion
+
+* README documents icons as a first-class Themed SVG use: tokens, light/dark and
+  extended presets, host CSS variables with fallbacks, and CSS `@keyframes`
+  motion (SMIL remains rejected).
+
 == 2026-12-04
 
 === npm scope
